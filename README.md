@@ -17,7 +17,7 @@ Herramientas
 
 Vista del dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](https://github.com/FlanDeCocoo/macro-financiero-chile-powerbi/raw/main/Dashboard.png)
 
 Hallazgos clave
 
